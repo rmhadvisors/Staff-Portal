@@ -117,7 +117,7 @@ export const tools: Tool[] = [
   { id: "tds-working", name: "TDS Working", category: "tds", description: "Payment register & TDS working format.", icon: FileBarChart, status: "soon" },
   { id: "tds-pan", name: "PAN Inoperative Check", category: "tds", description: "Bulk PAN operative status check.", icon: UserCheck, status: "soon" },
   { id: "tds-mom", name: "Monthly TDS Comparison", category: "tds", description: "Month-on-month cross-check & differences.", icon: CalendarClock, status: "live", url: "https://tds-frontend-mu.vercel.app/" },
-  { id: "tds-audit", name: "TDS Audit Summary", category: "tds", description: "TDS audit working & summary report.", icon: ClipboardCheck, status: "soon" },
+  { id: "tds-audit", name: "TDS Audit Summary", category: "tds", description: "TDS audit working & summary report.", icon: ClipboardCheck, status: "live", url: "https://audittdsfrontend.pages.dev/" },
   { id: "aud-report", name: "Audit Report Generator", category: "audit", description: "Visit & in-house audit report formats.", icon: FileCheck2, status: "soon" },
   { id: "aud-cma", name: "CMA Report", category: "audit", description: "Generate CMA reports for clients.", icon: FileText, status: "soon" },
   { id: "aud-bgcheck", name: "Entity Screener", category: "audit", description: "Screen entities across IT, GST, TDS, MCA and MSME.", icon: SearchCheck, status: "live", url: "https://15-entity-screener.vercel.app/" },
